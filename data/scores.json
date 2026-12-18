@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T17:37:39.109054+00:00",
+  "generatedAt": "2026-12-18T21:36:28.831647+00:00",
   "source": "GDELT (news tone/volume, 3-day window) blended 50/50 with baseline",
   "countries": [
     {
@@ -11,7 +11,28 @@
       "regulatory": 84,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Pakistan , 3 regional powers step up Afghan diplomacy - Newspaper",
+          "url": "https://www.dawn.com/news/2051352/pakistan-3-regional-powers-step-up-afghan-diplomacy",
+          "domain": "dawn.com"
+        },
+        {
+          "title": "ICRC Supplies Hospitals in Three Afghan Provinces",
+          "url": "https://www.khaama.com/icrc-medical-supplies-afghanistan-winter-hospitals/",
+          "domain": "khaama.com"
+        },
+        {
+          "title": "Gunmen kill 2 workers conducting polio vaccine campaign in Pakistan",
+          "url": "https://timesofoman.com/article/180387-gunmen-kill-2-workers-conducting-polio-vaccine-campaign-in-pakistan",
+          "domain": "timesofoman.com"
+        },
+        {
+          "title": "10 civilians killed in attack on vehicles in Balochistan",
+          "url": "https://pajhwok.com/2026/12/16/10-civilians-killed-in-attack-on-vehicles-in-balochistan/",
+          "domain": "pajhwok.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -31,15 +52,36 @@
     {
       "name": "Australia",
       "region": "Oceania",
-      "political": 36,
+      "political": 17,
       "conflict": 8,
       "economic": 13,
       "regulatory": 10,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [
+        {
+          "title": "India - Australia trade surges , but investment ties offer bigger opportunity : Philip Green",
+          "url": "https://www.thehindu.com/business/Economy/india-australia-trade-surges-but-investment-ties-offer-bigger-opportunity-philip-green/article71804707.ece",
+          "domain": "thehindu.com"
+        },
+        {
+          "title": "Australia probes criminal links to cyberattacks , PM Albanese urges AI safeguards",
+          "url": "https://www.thehindu.com/sci-tech/technology/australia-probes-criminal-links-to-cyberattacks-pm-albanese-urges-ai-safeguards/article71820828.ece",
+          "domain": "thehindu.com"
+        },
+        {
+          "title": "Former Marine accused of training Chinese military pilots has been extradited to the US",
+          "url": "https://kvia.com/news/us-world/cnn-world/2026/12/16/former-marine-accused-of-training-chinese-military-pilots-has-been-extradited-to-the-us/",
+          "domain": "kvia.com"
+        },
+        {
+          "title": "AI - Powered Cybercrime : How AI Is Reshaping the Global Cybersecurity Landscape",
+          "url": "https://www.sbs.com.au/language/indonesian/en/podcast-episode/ai-powered-cybercrime-how-ai-is-reshaping-the-global-cybersecurity-landscape/f9itwwn0r",
+          "domain": "sbs.com.au"
+        }
+      ],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Azerbaijan",
@@ -62,9 +104,30 @@
       "economic": 44,
       "regulatory": 42,
       "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
-      "toneReading": "No recent coverage found.",
+      "note": "Live-updated from recent news coverage.",
+      "headlines": [
+        {
+          "title": "What next after lapse of Ganga Water Treaty ? | Explained",
+          "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
+          "domain": "thehindu.com"
+        },
+        {
+          "title": "Erasing Bangladesh , erasing India : The dangerous politics of 1971",
+          "url": "https://scroll.in/article/1097770/erasing-bangladesh-erasing-india-the-dangerous-politics-of-1971",
+          "domain": "scroll.in"
+        },
+        {
+          "title": "Look forward to fostering ties with India : Bangladesh FM Rahman",
+          "url": "https://news.webindia123.com/news/Articles/World/20261217/4534001.html",
+          "domain": "news.webindia123.com"
+        },
+        {
+          "title": "Humaiun Kobir Statement On KNF | KNF is a terrorist organisation : Humaiun Kobir",
+          "url": "https://www.thedailystar.net/news/governance/news/knf-terrorist-organisation-humaiun-kobir-4360911",
+          "domain": "thedailystar.net"
+        }
+      ],
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
       "volumeReading": null
     },
     {
@@ -141,28 +204,7 @@
       "regulatory": 40,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Gunmen kill at least 13 in attack in southwestern Colombia \u2013 Winnipeg Free Press",
-          "url": "https://www.winnipegfreepress.com/world/2026/12/14/gunmen-kill-at-least-13-in-attack-in-southwestern-colombia",
-          "domain": "winnipegfreepress.com"
-        },
-        {
-          "title": "Separate drone attacks in Colombia kill 6 soldiers and wound 9 others",
-          "url": "https://abcnews.com/International/wireStory/separate-drone-attacks-colombia-kill-6-soldiers-wound-138886804",
-          "domain": "abcnews.com"
-        },
-        {
-          "title": "Colombia cuts ties with Cuba , Nicaragua over  authoritarian regime ; diplomats expelled",
-          "url": "https://www.hindustantimes.com/world-news/colombia-cuts-ties-with-cuba-nicaragua-over-authoritarian-regimes-diplomats-expelled-101797303073252.html",
-          "domain": "hindustantimes.com"
-        },
-        {
-          "title": "Colombia severs diplomatic ties with Cuba and Nicaragua",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/colombia-severs-diplomatic-ties-with-cuba-and-nicaragua",
-          "domain": "freemalaysiatoday.com"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -201,21 +243,37 @@
       "regulatory": 13,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Antonio Guterres laments global conflict in United Nations farewell speech",
+          "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo",
+          "domain": "bbc.co.uk"
+        },
+        {
+          "title": "Priyank Kharge urges caution over overseas jobs after AI - enabled Russian recruitment operation exposed",
+          "url": "http://www.nigeriasun.com/news/279508945/priyank-kharge-urges-caution-over-overseas-jobs-after-ai-enabled-russian-recruitment-operation-exposed",
+          "domain": "nigeriasun.com"
+        },
+        {
+          "title": "Race for Next UN Secretary - General and Battle for its Future",
+          "url": "https://thenewsnigeria.com.ng/2026/12/13/race-for-next-un-secretary-general-and-battle-for-its-future/",
+          "domain": "thenewsnigeria.com.ng"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Egypt",
       "region": "MENA",
-      "political": 53,
+      "political": 46,
       "conflict": 34,
       "economic": 56,
       "regulatory": 44,
-      "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
+      "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
@@ -227,7 +285,28 @@
       "regulatory": 52,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Africa : Ethiopia Ranks Second in Africa in Attracting Multilateral Infrastructure Finance",
+          "url": "https://allafrica.com/stories/202612160131.html",
+          "domain": "allafrica.com"
+        },
+        {
+          "title": "Ethiopia Dismisses Reports of 2028 Afcon Bid Withdrawal , Awaits CAF Verdict",
+          "url": "https://allafrica.com/stories/202612170109.html",
+          "domain": "allafrica.com"
+        },
+        {
+          "title": "Ethiopia Accelerates Push for Complete Sovereignty Across Clothing , Food , and Pharmaceuticals - PM Abiy",
+          "url": "https://allafrica.com/stories/202612170171.html",
+          "domain": "allafrica.com"
+        },
+        {
+          "title": "A find in Ethiopia shows early human relatives butchered an elephant for food 2 . 6 million years ago",
+          "url": "https://www.whec.com/ap-top-news/a-find-in-ethiopia-shows-early-human-relatives-butchered-an-elephant-for-food-2-6-million-years-ago/",
+          "domain": "whec.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -273,15 +352,36 @@
     {
       "name": "Haiti",
       "region": "Latin America",
-      "political": 74,
+      "political": 88,
       "conflict": 84,
       "economic": 78,
       "regulatory": 82,
-      "trend": "down",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been light this week."
+      "trend": "up",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [
+        {
+          "title": "Haiti - FLASH : A contingent from Bangladesh is set to depart Dhaka for Haiti on December 14",
+          "url": "https://www.haitilibre.com/en/news-49105-haiti-flash-a-contingent-from-bangladesh-is-set-to-depart-dhaka-for-haiti-on-december-14.html",
+          "domain": "haitilibre.com"
+        },
+        {
+          "title": "Could Bukele Haiti Gambit Work ? - The American Conservative",
+          "url": "https://www.theamericanconservative.com/could-bukeles-haiti-gambit-work/",
+          "domain": "theamericanconservative.com"
+        },
+        {
+          "title": "Haiti - Politic : Haiti and Panama strengthen bilateral cooperation - HaitiLibre . com : Haiti news 7 / 7",
+          "url": "https://www.haitilibre.com/en/news-49107-haiti-politic-haiti-and-panama-strengthen-bilateral-cooperation.html",
+          "domain": "haitilibre.com"
+        },
+        {
+          "title": "Haiti - FLASH : More than 2 , 000 Dominican soldiers are taking part in maneuvers on the border with Haiti",
+          "url": "https://www.haitilibre.com/en/news-49103-haiti-flash-more-than-2-000-dominican-soldiers-are-taking-part-in-maneuvers-on-the-border-with-haiti.html",
+          "domain": "haitilibre.com"
+        }
+      ],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "India",
@@ -299,12 +399,12 @@
     {
       "name": "Indonesia",
       "region": "Southeast Asia",
-      "political": 38,
+      "political": 28,
       "conflict": 20,
       "economic": 30,
       "regulatory": 32,
-      "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [
         {
           "title": "Oceans did not lose in Antalya , as many might think - Academia",
@@ -327,7 +427,7 @@
           "domain": "tribune.com.pk"
         }
       ],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
@@ -346,15 +446,15 @@
     {
       "name": "Israel",
       "region": "MENA",
-      "political": 61,
+      "political": 58,
       "conflict": 66,
       "economic": 34,
       "regulatory": 30,
       "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Italy",
@@ -372,15 +472,15 @@
     {
       "name": "Japan",
       "region": "East Asia",
-      "political": 16,
+      "political": 34,
       "conflict": 10,
       "economic": 22,
       "regulatory": 14,
-      "trend": "down",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Jordan",
@@ -411,14 +511,14 @@
     {
       "name": "Kenya",
       "region": "Sub-Saharan Africa",
-      "political": 36,
+      "political": 42,
       "conflict": 28,
       "economic": 38,
       "regulatory": 34,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
       "volumeReading": null
     },
     {
@@ -450,14 +550,14 @@
     {
       "name": "Malaysia",
       "region": "Southeast Asia",
-      "political": 31,
+      "political": 41,
       "conflict": 13,
       "economic": 14,
       "regulatory": 18,
-      "trend": "down",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
       "volumeReading": null
     },
     {
@@ -489,14 +589,14 @@
     {
       "name": "Morocco",
       "region": "MENA",
-      "political": 43,
+      "political": 32,
       "conflict": 20,
       "economic": 38,
       "regulatory": 18,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
@@ -549,15 +649,36 @@
     {
       "name": "North Korea",
       "region": "East Asia",
-      "political": 75,
+      "political": 86,
       "conflict": 60,
       "economic": 84,
       "regulatory": 92,
-      "trend": "down",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been light this week."
+      "trend": "up",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [
+        {
+          "title": "North Korea to take  decisive step toward bolstering nuclear forces",
+          "url": "https://www.wsbradio.com/news/world/north-korea-take/J3GKROCH3Y64FDLCNGL4I3PV3Q/",
+          "domain": "wsbradio.com"
+        },
+        {
+          "title": "North Korea to take  decisive  steps toward bolstering nuclear forces at meeting",
+          "url": "https://abcnews.com/International/wireStory/north-korea-decisive-steps-bolstering-nuclear-forces-upcoming-138925631",
+          "domain": "abcnews.com"
+        },
+        {
+          "title": "Japan new $50 Billion long range missile deal puts North Korea , China , and Russia on high alert \u2013 NaturalNews . com",
+          "url": "https://www.naturalnews.com/2026-12-16-japans-new-long-range-missile-countries-high-alert.html",
+          "domain": "naturalnews.com"
+        },
+        {
+          "title": "World Watch | The Shillong Times",
+          "url": "https://theshillongtimes.com/2026/12/16/world-watch-967/",
+          "domain": "theshillongtimes.com"
+        }
+      ],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Pakistan",
@@ -568,7 +689,28 @@
       "regulatory": 50,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Jaishankar congratulates Israel new foreign minister , discusses bilateral ties",
+          "url": "https://www.hindustantimes.com/india-news/jaishankar-congratulates-israel-s-new-foreign-minister-discusses-bilateral-ties-101797173159258.html",
+          "domain": "hindustantimes.com"
+        },
+        {
+          "title": "Pakistan , 3 regional powers step up Afghan diplomacy - Newspaper",
+          "url": "https://www.dawn.com/news/2051352/pakistan-3-regional-powers-step-up-afghan-diplomacy",
+          "domain": "dawn.com"
+        },
+        {
+          "title": "Saudi Arabia , Qatar and Turkiye stand with Pakistan after 10 Killed in Balochistan Pasni Attacks",
+          "url": "https://pakobserver.net/saudi-arabia-qatar-and-turkiye-stand-with-pakistan-after-10-killed-in-balochistans-pasni-attacks/",
+          "domain": "pakobserver.net"
+        },
+        {
+          "title": "Pakistan , Huawei discuss cooperation in AI , connectivity",
+          "url": "https://www.radio.gov.pk/13-12-2026/pakistan-huawei-to-strengthen-cooperation-in-ai-connectivity",
+          "domain": "radio.gov.pk"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -592,7 +734,7 @@
       "conflict": 30,
       "economic": 32,
       "regulatory": 30,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
@@ -618,7 +760,7 @@
       "conflict": 14,
       "economic": 22,
       "regulatory": 16,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [
         {
@@ -687,15 +829,15 @@
     {
       "name": "Singapore",
       "region": "Southeast Asia",
-      "political": 30,
+      "political": 8,
       "conflict": 4,
       "economic": 10,
       "regulatory": 8,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Somalia",
@@ -706,7 +848,28 @@
       "regulatory": 42,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Ethiopia : A Twelve - Month Test - UN Resolution 2839 and Somalia Bid to Reclaim Security Sovereignty",
+          "url": "https://allafrica.com/stories/202612160099.html",
+          "domain": "allafrica.com"
+        },
+        {
+          "title": "Fighters loyal to former state president take control of the Somali city of Baidoa",
+          "url": "https://abcnews.com/International/wireStory/fighters-loyal-former-state-president-control-somali-city-138886133",
+          "domain": "abcnews.com"
+        },
+        {
+          "title": "Somalia : Somali Government Briefs Foreign Diplomats On Security Situation and South West Crisis",
+          "url": "https://allafrica.com/stories/202612160137.html",
+          "domain": "allafrica.com"
+        },
+        {
+          "title": "A Saudi - linked oil tanker sank off Djibouti and 7 people are missing",
+          "url": "https://abcnews.com/International/wireStory/saudi-linked-oil-tanker-sank-off-djibouti-7-138997939",
+          "domain": "abcnews.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -726,15 +889,36 @@
     {
       "name": "South Korea",
       "region": "East Asia",
-      "political": 38,
+      "political": 30,
       "conflict": 24,
       "economic": 20,
       "regulatory": 18,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [
+        {
+          "title": "South Korean president urges G20 to promote economic growth through innovation",
+          "url": "https://www.trend.az/world/4257615.html",
+          "domain": "trend.az"
+        },
+        {
+          "title": "Exclusive : Incheon ambassador eyes closer China - South Korea ties , proposes greater Yellow Sea economic connectivity",
+          "url": "https://www.globaltimes.cn/page/202612/1376433.shtml",
+          "domain": "globaltimes.cn"
+        },
+        {
+          "title": "International flight has to turn back after man  locked himself in toilet with wife",
+          "url": "https://article.wn.com/view/2026/12/16/international_flight_has_to_turn_back_after_man_aposlocked_h/",
+          "domain": "article.wn.com"
+        },
+        {
+          "title": "North Korea to take  decisive  steps toward bolstering nuclear forces at meeting",
+          "url": "https://abcnews.com/International/wireStory/north-korea-decisive-steps-bolstering-nuclear-forces-upcoming-138925631",
+          "domain": "abcnews.com"
+        }
+      ],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Sri Lanka",
@@ -743,7 +927,7 @@
       "conflict": 18,
       "economic": 52,
       "regulatory": 38,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
@@ -778,27 +962,48 @@
     {
       "name": "Taiwan",
       "region": "East Asia",
-      "political": 49,
+      "political": 44,
       "conflict": 48,
       "economic": 26,
       "regulatory": 20,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [
+        {
+          "title": "Taiwan says it reached deal with China on new airport to ensure flight safety",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/17/taiwan-says-it-reached-deal-with-china-on-new-airport-to-ensure-flight-safety",
+          "domain": "freemalaysiatoday.com"
+        },
+        {
+          "title": "TSMC , Taiwan Bull Case For 2032 \u2013 NextBigFuture . com",
+          "url": "https://www.nextbigfuture.com/2026/12/tsmc-taiwan-bull-case-for-2032.html",
+          "domain": "nextbigfuture.com"
+        },
+        {
+          "title": "Here What Went Down During Trump and Xi Meeting in Florida",
+          "url": "https://townhall.com/news/cameron-arcand/2026/12/16/heres-what-went-down-during-trump-and-xis-meeting-in-florida-n2688222",
+          "domain": "townhall.com"
+        },
+        {
+          "title": "Taiwan GDP Growth 13 . 28 % \u2013 NextBigFuture . com",
+          "url": "https://www.nextbigfuture.com/2026/12/taiwan-gdp-growth-13-28.html",
+          "domain": "nextbigfuture.com"
+        }
+      ],
+      "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Thailand",
       "region": "Southeast Asia",
-      "political": 44,
+      "political": 40,
       "conflict": 26,
       "economic": 32,
       "regulatory": 34,
       "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
@@ -882,14 +1087,14 @@
     {
       "name": "Vietnam",
       "region": "Southeast Asia",
-      "political": 22,
+      "political": 35,
       "conflict": 12,
       "economic": 24,
       "regulatory": 30,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
       "volumeReading": null
     },
     {
@@ -920,6 +1125,18 @@
     }
   ],
   "alerts": [
+    {
+      "name": "South Korea",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-18T21:36:28.831647+00:00"
+    },
+    {
+      "name": "Morocco",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-18T21:36:28.831647+00:00"
+    },
     {
       "name": "South Korea",
       "from": "LOW",
@@ -1086,18 +1303,6 @@
       "name": "South Korea",
       "from": "LOW",
       "to": "GUARDED",
-      "at": "2026-12-15T00:34:49.503977+00:00"
-    },
-    {
-      "name": "Venezuela",
-      "from": "HIGH",
-      "to": "ELEVATED",
-      "at": "2026-12-15T00:34:49.503977+00:00"
-    },
-    {
-      "name": "Myanmar",
-      "from": "SEVERE",
-      "to": "HIGH",
       "at": "2026-12-15T00:34:49.503977+00:00"
     }
   ]
