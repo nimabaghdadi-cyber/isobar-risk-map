@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-27T12:41:00.757088+00:00",
+  "generatedAt": "2026-12-27T21:53:10.267094+00:00",
   "source": "GDELT (news tone/volume, 3-day window) blended 50/50 with baseline",
   "countries": [
     {
       "name": "Afghanistan",
       "region": "South Asia",
       "political": 78,
-      "conflict": 71,
+      "conflict": 70,
       "economic": 80,
       "regulatory": 84,
       "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been notably negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Argentina",
@@ -31,15 +31,15 @@
     {
       "name": "Australia",
       "region": "Oceania",
-      "political": 38,
+      "political": 17,
       "conflict": 8,
       "economic": 13,
       "regulatory": 10,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Azerbaijan",
@@ -50,7 +50,28 @@
       "regulatory": 20,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "OSCE reaches deal for future chairmanship after diplomatic deadlock",
+          "url": "https://www.euronews.com/2026/12/27/osce-reaches-deal-for-future-chairmanship-after-diplomatic-deadlock",
+          "domain": "euronews.com"
+        },
+        {
+          "title": "Prime Minister of Republic of Moldova sends congratulatory letter to President Ilham Aliyev",
+          "url": "https://www.trend.az/azerbaijan/4262045.html",
+          "domain": "trend.az"
+        },
+        {
+          "title": "Azerbaijan Minister of Defense meets with young soldiers ( PHOTO / VIDEO )",
+          "url": "https://www.trend.az/azerbaijan/4262017.html",
+          "domain": "trend.az"
+        },
+        {
+          "title": "Condition of man injured in landmine explosion in Azerbaijan Khojavend revealed",
+          "url": "https://www.trend.az/azerbaijan/4262031.html",
+          "domain": "trend.az"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -63,43 +84,22 @@
       "regulatory": 42,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Tarique Rahman Possible India Visit | What India must get right before a possible visit by Tarique Rahman",
-          "url": "https://www.thedailystar.net/news/world/south-asia/news/what-india-must-get-right-possible-visit-tarique-rahman-4368786",
-          "domain": "thedailystar.net"
-        },
-        {
-          "title": "Our leader has decided to go by land route : Awami League leader Hasan Mahmud on Hasina December 28 return",
-          "url": "https://www.tribuneindia.com/news/world/our-leader-has-decided-to-go-by-land-route-awami-league-leader-hasan-mahmud-on-hasinas-december-28-return/",
-          "domain": "tribuneindia.com"
-        },
-        {
-          "title": "Bangladesh Dismisses Sheikh Hasina Return Announcement , Seeks Extradition",
-          "url": "https://www.oneindia.com/international/bangladesh-dismisses-sheikh-hasinas-return-announcement-seeks-extradition-8296385.html",
-          "domain": "oneindia.com"
-        },
-        {
-          "title": "Sheikh Hasina To Return To Bangladesh Between December 25 And 27",
-          "url": "https://www.oneindia.com/international/sheikh-hasina-to-return-to-bangladesh-between-december-25-and-27-8296307.html",
-          "domain": "oneindia.com"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Belarus",
       "region": "Europe",
-      "political": 66,
+      "political": 62,
       "conflict": 36,
       "economic": 67,
       "regulatory": 72,
       "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been light this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Brazil",
@@ -130,14 +130,14 @@
     {
       "name": "Chile",
       "region": "Latin America",
-      "political": 24,
+      "political": 39,
       "conflict": 14,
       "economic": 26,
       "regulatory": 22,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
       "volumeReading": null
     },
     {
@@ -160,7 +160,7 @@
       "conflict": 56,
       "economic": 38,
       "regulatory": 40,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
@@ -182,14 +182,14 @@
     {
       "name": "DR Congo",
       "region": "Sub-Saharan Africa",
-      "political": 72,
+      "political": 83,
       "conflict": 80,
       "economic": 68,
       "regulatory": 64,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
+      "toneReading": "Coverage over the last 3 days has been notably negative.",
       "volumeReading": null
     },
     {
@@ -214,19 +214,6 @@
       "regulatory": 44,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
-    },
-    {
-      "name": "Ethiopia",
-      "region": "Sub-Saharan Africa",
-      "political": 60,
-      "conflict": 62,
-      "economic": 58,
-      "regulatory": 52,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [
         {
           "title": "Ethiopia wants Egypt to pay billions for blocked River Nile projects",
@@ -234,23 +221,36 @@
           "domain": "africanews.com"
         },
         {
-          "title": "Italy and UN partner on experimental vocational training programme for refugees",
-          "url": "https://www.euronews.com/2026/12/25/italy-partners-with-un-to-bring-refugees-to-europe-through-vocational-training",
-          "domain": "euronews.com"
+          "title": "Talarico tall tale about Christmas * WorldNetDaily * by Jerry Newcombe",
+          "url": "https://www.wnd.com/2026/12/talaricos-tall-tale-about-christmas/",
+          "domain": "wnd.com"
         },
         {
-          "title": "Economic Commission for Africa",
-          "url": "https://www.uneca.org/stories/eca-supports-ethiopian-securities-exchange-developing-all-share-index",
-          "domain": "uneca.org"
+          "title": "UN , Egypt Back Pakistan Borrower Platform Leadership",
+          "url": "https://arynews.tv/finance-minister-outlines-way-forward-for-borrowers-platform-un-and-egypt-reaffirm-strong-support-for-pakistans-leadership",
+          "domain": "arynews.tv"
         },
         {
-          "title": "2 women killed , 24 people injured in Saudi Arabia by debris from intercepted Houthi missile",
-          "url": "https://aa.com.tr/en/world/2-women-killed-24-people-injured-in-saudi-arabia-by-debris-from-intercepted-houthi-missile/4171927",
-          "domain": "aa.com.tr"
+          "title": "Karachi to stage World Under - 23 Squash Championship in June",
+          "url": "https://www.pakistantoday.com.pk/2026/12/24/karachi-to-stage-world-under-23-squash-championship-in-june-2027",
+          "domain": "pakistantoday.com.pk"
         }
       ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
+    },
+    {
+      "name": "Ethiopia",
+      "region": "Sub-Saharan Africa",
+      "political": 62,
+      "conflict": 62,
+      "economic": 58,
+      "regulatory": 52,
+      "trend": "flat",
+      "note": "Live-updated from recent news coverage.",
+      "headlines": [],
+      "toneReading": "Coverage over the last 3 days has leaned negative.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "France",
@@ -274,28 +274,7 @@
       "regulatory": 38,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Georgia Power shares storm safety guidance as crews respond to outages across Georgia",
-          "url": "https://www.wtoc.com/2026/12/23/georgia-power-shares-storm-safety-guidance-crews-respond-outages-across-georgia/",
-          "domain": "wtoc.com"
-        },
-        {
-          "title": "Gov . Brian Kemp , GEMA director to provide South Georgia flood update",
-          "url": "https://www.walb.com/2026/12/27/gov-kemp-visit-douglas-sunday-address-south-georgia-flooding/",
-          "domain": "walb.com"
-        },
-        {
-          "title": "Georgia Film Boom Goes Bust , Studios Closing , Jobs Fleeing",
-          "url": "https://www.breitbart.com/entertainment/2026/12/26/georgias-film-boom-goes-bust-studios-closing-jobs-fleeing/",
-          "domain": "breitbart.com"
-        },
-        {
-          "title": "Exclusive : Georgia Lone Holdout To US - Swiss Deal On OSCE Leadership",
-          "url": "https://www.rferl.org/a/georgia-obstacle-osce-leadership-deal-azerbaijan-armenia/33925513.html",
-          "domain": "rferl.org"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -321,7 +300,28 @@
       "regulatory": 82,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "A new idea to fix Haiti",
+          "url": "https://www.americanthinker.com/blog/2026/12/a-new-idea-to-fix-haiti/",
+          "domain": "americanthinker.com"
+        },
+        {
+          "title": "Urgent assistance  needed for 340 , 000 people in Haiti , says UN",
+          "url": "https://www.jamaicaobserver.com/2026/12/27/urgent-assistance-needed-340000-people-haiti-says-un/",
+          "domain": "jamaicaobserver.com"
+        },
+        {
+          "title": "Haiti - Diaspora : Numerous complaints and grievances against Sunrise Airways - HaitiLibre . com : Haiti news 7 / 7",
+          "url": "https://www.haitilibre.com/en/news-49204-haiti-diaspora-numerous-complaints-and-grievances-against-sunrise-airways.html",
+          "domain": "haitilibre.com"
+        },
+        {
+          "title": "Eye Magazine | Blog | Art for aid",
+          "url": "https://www.eyemagazine.com/blog/post/art-for-aid",
+          "domain": "eyemagazine.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -334,22 +334,43 @@
       "regulatory": 32,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "IIRIS Secure India Summit Highlights India Need to Operate as One Integrated Security Unit",
+          "url": "https://www.business-standard.com/content/press-releases-ani/iiris-s-secure-india-summit-highlights-india-s-need-to-operate-as-one-integrated-security-unit-126122100938_1.html",
+          "domain": "business-standard.com"
+        },
+        {
+          "title": "India Holds Just 1 % Of Canada $550 Billion Market",
+          "url": "https://www.rediff.com/business/interview/india-holds-just-1-of-canadas-550-billion-market/20261221.htm",
+          "domain": "rediff.com"
+        },
+        {
+          "title": "Thank You For Buying Boeing : Trump Praises Air India As New Dreamliners Arrive On US Routes",
+          "url": "https://www.oneindia.com/international/thank-you-for-buying-boeing-trump-praises-air-india-as-new-dreamliners-arrive-on-us-routes-8299117.html",
+          "domain": "oneindia.com"
+        },
+        {
+          "title": "Haleon Strengthens India Preventive Oral Health Agenda as Oral Health Collaborative Network Brings Together Policymakers and Healthcare Experts",
+          "url": "https://www.business-standard.com/content/press-releases-ani/haleon-strengthens-india-s-preventive-oral-health-agenda-as-oral-health-collaborative-network-brings-together-policymakers-and-healthcare-experts-126122100677_1.html",
+          "domain": "business-standard.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Indonesia",
       "region": "Southeast Asia",
-      "political": 40,
+      "political": 28,
       "conflict": 20,
       "economic": 30,
       "regulatory": 32,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Iran",
@@ -367,15 +388,15 @@
     {
       "name": "Israel",
       "region": "MENA",
-      "political": 69,
-      "conflict": 72,
+      "political": 58,
+      "conflict": 66,
       "economic": 34,
       "regulatory": 30,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been notably negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Italy",
@@ -386,7 +407,28 @@
       "regulatory": 17,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Italy to send 12 decommissoned Eurofighter jets to Ukraine : Report",
+          "url": "https://aa.com.tr/en/europe/italy-to-send-12-decommissoned-eurofighter-jets-to-ukraine-report/4167694",
+          "domain": "aa.com.tr"
+        },
+        {
+          "title": "Italy and UN partner on experimental vocational training programme for refugees",
+          "url": "https://www.euronews.com/2026/12/25/italy-partners-with-un-to-bring-refugees-to-europe-through-vocational-training",
+          "domain": "euronews.com"
+        },
+        {
+          "title": "Mentorella : The Historic Italian Mountaintop Refuge Where Popes Go to Encounter Mary",
+          "url": "https://www.ncregister.com/news/mentorella-the-historic-italian-mountaintop-refuge-where-popes-go-to-encounter-mary",
+          "domain": "ncregister.com"
+        },
+        {
+          "title": "Kuwait responds to hostile drone , missile threats as sirens sound nationwide",
+          "url": "http://www.jpost.com/middle-east/iran-news/article-918937",
+          "domain": "jpost.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -406,36 +448,15 @@
     {
       "name": "Jordan",
       "region": "MENA",
-      "political": 46,
+      "political": 36,
       "conflict": 11,
       "economic": 40,
       "regulatory": 20,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "Shop the Nike Air Jordan 1 Low Summit White / New Slate",
-          "url": "https://www.highsnobiety.com/p/air-jordan-1-low-summit-white-new-slate/",
-          "domain": "highsnobiety.com"
-        },
-        {
-          "title": "BBC radio star flooded with support as they present last commentary amidst cuts | TV & Radio | Showbiz & TV",
-          "url": "https://www.express.co.uk/showbiz/tv-radio/2277252/bbc-radio-star-support-goodbye",
-          "domain": "express.co.uk"
-        },
-        {
-          "title": "Jordan hangs 3 men who killed 10 in Greek Orthodox church attack",
-          "url": "https://www.christianpost.com/news/jordan-hangs-3-men-who-killed-10-in-greek-orthodox-church-attack.html",
-          "domain": "christianpost.com"
-        },
-        {
-          "title": "Michael Jordan card pulled from pack by 9 - year - old boy sells for record $5 . 551 million at Heritage",
-          "url": "https://artdaily.com/story/24396",
-          "domain": "artdaily.com"
-        }
-      ],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Kazakhstan",
@@ -446,35 +467,14 @@
       "regulatory": 36,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Kazakhstan 1 GW Data Center Valley project moves forward amid energy and environmental concerns",
-          "url": "https://www.euronews.com/2026/12/27/kazakhstans-1-gw-data-center-valley-project-moves-forward-amid-energy-and-environmental-co",
-          "domain": "euronews.com"
-        },
-        {
-          "title": "After Decades Of Encouraging Ethnic Kazakhs To Return , Kazakhstan Makes It Harder To Come Home",
-          "url": "https://www.rferl.org/a/kazakhstan-qandas-migration-ethnic-kazakhs-china/33925693.html",
-          "domain": "rferl.org"
-        },
-        {
-          "title": "Kazakhstan Tarbagatay Munay plans 54 new wells at Sarybulak oil field by 2036",
-          "url": "https://www.trend.az/casia/kazakhstan/4261569.html",
-          "domain": "trend.az"
-        },
-        {
-          "title": "Serbian grandmaster Sarana leads World Rapid Championship after five rounds",
-          "url": "https://aa.com.tr/en/turkiye/serbian-grandmaster-sarana-leads-world-rapid-championship-after-five-rounds/4172067",
-          "domain": "aa.com.tr"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Kenya",
       "region": "Sub-Saharan Africa",
-      "political": 44,
+      "political": 43,
       "conflict": 28,
       "economic": 38,
       "regulatory": 34,
@@ -487,15 +487,15 @@
     {
       "name": "Lebanon",
       "region": "MENA",
-      "political": 65,
-      "conflict": 34,
+      "political": 73,
+      "conflict": 38,
       "economic": 64,
       "regulatory": 20,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has been notably negative.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Libya",
@@ -513,15 +513,15 @@
     {
       "name": "Malaysia",
       "region": "Southeast Asia",
-      "political": 43,
+      "political": 31,
       "conflict": 13,
       "economic": 14,
       "regulatory": 18,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Mali",
@@ -552,27 +552,48 @@
     {
       "name": "Morocco",
       "region": "MENA",
-      "political": 32,
+      "political": 47,
       "conflict": 20,
       "economic": 38,
       "regulatory": 18,
-      "trend": "down",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
+      "toneReading": "Coverage over the last 3 days has leaned negative.",
       "volumeReading": null
     },
     {
       "name": "Myanmar",
       "region": "Southeast Asia",
-      "political": 71,
+      "political": 82,
       "conflict": 78,
       "economic": 72,
       "regulatory": 70,
-      "trend": "down",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "trend": "up",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [
+        {
+          "title": "Which Country Eats The Most Rice ?",
+          "url": "https://www.aol.com/articles/country-eats-most-rice-223500000.html",
+          "domain": "aol.com"
+        },
+        {
+          "title": "MYANMAR - YANGON - CITIC STAR SCHOLARSHIP - LAUNCH CEREMONY",
+          "url": "http://www.beijingbulletin.com/news/279524463/myanmar-yangon-citic-star-scholarship-launch-ceremony",
+          "domain": "beijingbulletin.com"
+        },
+        {
+          "title": "Migrant crisis as 240 people discovered living on uninhabited island | World | News",
+          "url": "https://www.express.co.uk/news/world/2276101/migrant-crisis-240-people-discovered-jungle-island",
+          "domain": "express.co.uk"
+        },
+        {
+          "title": "Vietnam PM to meet Chinese premier on first official trip to China",
+          "url": "https://vietnamnet.vn/en/vietnam-s-pm-to-meet-chinese-premier-on-first-official-trip-to-china-2588911.html",
+          "domain": "vietnamnet.vn"
+        }
+      ],
+      "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
@@ -584,56 +605,35 @@
       "regulatory": 50,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Tinubu Sold Nigeria Refineries , All Current Lawmakers Must Go in 2027 - Sen Maidoki - Latest News In Nigeria , Nigeria News Today , Your Online Nigerian Newspaper",
-          "url": "https://www.nigerianeye.com/2026/12/tinubu-sold-nigerias-refineries-all.html",
-          "domain": "nigerianeye.com"
-        },
-        {
-          "title": "Airtel Wins Best in Financial Inclusion at SERAS Awards \u2013 THISDAYLIVE",
-          "url": "https://www.thisdaylive.com/2026/12/24/airtel-wins-best-in-financial-inclusion-at-seras-awards/",
-          "domain": "thisdaylive.com"
-        },
-        {
-          "title": "TO RESTORE ECOWAS , NIAMEY BECKONS FOR TINUBU \u2013 THISDAYLIVE",
-          "url": "https://www.thisdaylive.com/2026/12/22/to-restore-ecowas-niamey-beckons-for-tinubu/",
-          "domain": "thisdaylive.com"
-        },
-        {
-          "title": "MKO June 12 documentary heads to united kingdom cinemas",
-          "url": "https://punchng.com/mko-june-12-documentary-heads-to-uk-cinemas/",
-          "domain": "punchng.com"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "North Korea",
       "region": "East Asia",
-      "political": 86,
+      "political": 75,
       "conflict": 60,
       "economic": 84,
       "regulatory": 92,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "down",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
+      "toneReading": "Coverage over the last 3 days has leaned negative.",
       "volumeReading": null
     },
     {
       "name": "Pakistan",
       "region": "South Asia",
-      "political": 58,
+      "political": 60,
       "conflict": 54,
       "economic": 62,
       "regulatory": 50,
       "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has leaned negative.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Peru",
@@ -651,15 +651,15 @@
     {
       "name": "Philippines",
       "region": "Southeast Asia",
-      "political": 34,
+      "political": 45,
       "conflict": 30,
       "economic": 32,
       "regulatory": 30,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Poland",
@@ -681,7 +681,7 @@
       "conflict": 14,
       "economic": 22,
       "regulatory": 16,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
@@ -696,7 +696,28 @@
       "regulatory": 76,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Ukraine strikes Russia with domestic ballistic missiles",
+          "url": "https://www.dw.com/en/ukraine-domestic-ballistic-missile-strike-russia/a-80301714",
+          "domain": "dw.com"
+        },
+        {
+          "title": "Languishing in Russian prisons , Californians hope Trump phones his  friend",
+          "url": "https://www.latimes.com/politics/story/2026-12-27/languishing-in-russian-prisons-californians-hope-trump-phones-his-friend",
+          "domain": "latimes.com"
+        },
+        {
+          "title": "Ukraine claims Russia  significantly  intensified military activities against Europe in 2026",
+          "url": "https://aa.com.tr/en/eurasia/ukraine-claims-russia-significantly-intensified-military-activities-against-europe-in-2026/4172615",
+          "domain": "aa.com.tr"
+        },
+        {
+          "title": "Arab News | Ukraine receives 251 bodies in swap with Russia",
+          "url": "https://www.arabnews.com/world/ukraine-receives-251-bodies-in-swap-with-russia-3017672",
+          "domain": "arabnews.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -709,56 +730,56 @@
       "regulatory": 36,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Pakistan condemns Houthi missile attack on Riyadh , reaffirms solidarity with Saudi Arabia",
+          "url": "https://www.samaa.tv/2087362946-pakistan-condemns-houthi-attack-on-riyadh-reaffirms-solidarity-with-saudi-arabia",
+          "domain": "samaa.tv"
+        },
+        {
+          "title": "Houthi - Saudi confrontation drags on as 2026 ends , retaliatory attacks dampen peace prospects",
+          "url": "https://www.prokerala.com/news/articles/a1853259.html",
+          "domain": "prokerala.com"
+        },
+        {
+          "title": "No Abraham Accords , No Reactor : Trump Is Right About Saudi Arabia",
+          "url": "https://www.gatestoneinstitute.org/23070/saudi-arabia-nuclear-reactor-abraham-accords",
+          "domain": "gatestoneinstitute.org"
+        },
+        {
+          "title": "Ablakwa thanks Saudi Arabia for lifting exit ban on 7 Ghanaians over Hajj",
+          "url": "https://www.myjoyonline.com/ablakwa-thanks-saudi-arabia-for-lifting-exit-ban-on-7-ghanaians-over-hajj/",
+          "domain": "myjoyonline.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Serbia",
       "region": "Europe",
-      "political": 56,
-      "conflict": 35,
+      "political": 39,
+      "conflict": 34,
       "economic": 43,
       "regulatory": 40,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Singapore",
       "region": "Southeast Asia",
-      "political": 34,
+      "political": 8,
       "conflict": 4,
       "economic": 10,
       "regulatory": 8,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "Singapore Dy PM joins Sikh community at Naam\u00a0 Ras festival , highlights role in nation - building",
-          "url": "https://www.dailyexcelsior.com/singapore-dy-pm-joins-sikh-community-at-naam-ras-festival-highlights-role-in-nation-building/",
-          "domain": "dailyexcelsior.com"
-        },
-        {
-          "title": "CTE - BKE bus incident : Brother - in - law claims body of driver",
-          "url": "https://www.channelnewsasia.com/singapore/bus-driver-brother-in-law-body-bke-cte-police-chase-6737561",
-          "domain": "channelnewsasia.com"
-        },
-        {
-          "title": "Singapore says Megaspeed to be charged after Nvidia chips diversion allegations",
-          "url": "https://www.yahoo.com/news/world/articles/singapore-says-megaspeed-charged-nvidia-080607946.html",
-          "domain": "yahoo.com"
-        },
-        {
-          "title": "Raymond Lam describes brotherhood with Ben Yeo , recalls the time he almost couldnt perform in Singapore",
-          "url": "https://www.asiaone.com:443/entertainment/raymond-lam-singapore-concert-ben-yeo",
-          "domain": "asiaone.com"
-        }
-      ],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Somalia",
@@ -782,7 +803,28 @@
       "regulatory": 40,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "England takes early control as South Africa slips to 72 - 4 in Boxing Day Test",
+          "url": "https://www.dailyexcelsior.com/england-takes-early-control-as-south-africa-slips-to-72-4-in-boxing-day-test/",
+          "domain": "dailyexcelsior.com"
+        },
+        {
+          "title": "From Trump to Formula One : South Africa high - stakes year in the global spotlight",
+          "url": "https://www.citizen.co.za/news/south-africa/from-trump-to-formula-one-south-africas-high-stakes-year-global-spotlight/",
+          "domain": "citizen.co.za"
+        },
+        {
+          "title": "South Africa vs England : Gus Atkinson on  huge  win in Johannesburg",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo",
+          "domain": "bbc.co.uk"
+        },
+        {
+          "title": "England - South Africa Test evenly poised",
+          "url": "https://tribune.com.pk/story/2647673/england-south-africa-test-evenly-poised",
+          "domain": "tribune.com.pk"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -802,96 +844,54 @@
     {
       "name": "Sri Lanka",
       "region": "South Asia",
-      "political": 47,
+      "political": 40,
       "conflict": 18,
       "economic": 52,
       "regulatory": 38,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "Disrupt Asia returns in March 2027 to accelerate Sri Lanka rise as regional innovation hub",
-          "url": "https://www.ft.lk/it-telecom-tech/Disrupt-Asia-returns-in-March-2027-to-accelerate-Sri-Lanka-s-rise-as-regional-innovation-hub/50-801823",
-          "domain": "ft.lk"
-        },
-        {
-          "title": "Huawei hosts dialogue on battery storage and Sri Lanka renewable energy future",
-          "url": "https://www.ft.lk/business/Huawei-hosts-dialogue-on-battery-storage-and-Sri-Lanka-s-renewable-energy-future/34-801813",
-          "domain": "ft.lk"
-        },
-        {
-          "title": "Virat Kohli 57th ODI Century Creates History , Equals Sachin Tendulkar 17th Century Record Against Sri Lanka",
-          "url": "https://www.jagranjosh.com/general-knowledge/virat-kohlis-57th-odi-century-creates-history-equals-sachin-tendulkars-17th-century-record-against-sri-lanka-1820015074-1",
-          "domain": "jagranjosh.com"
-        },
-        {
-          "title": "INEW Sri Lanka builds global business links for women",
-          "url": "https://www.ft.lk/business/INEW-Sri-Lanka-builds-global-business-links-for-women/34-801816",
-          "domain": "ft.lk"
-        }
-      ],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Sudan",
       "region": "Sub-Saharan Africa",
-      "political": 81,
-      "conflict": 95,
+      "political": 90,
+      "conflict": 94,
       "economic": 86,
       "regulatory": 80,
-      "trend": "down",
+      "trend": "up",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
+    },
+    {
+      "name": "Syria",
+      "region": "MENA",
+      "political": 70,
+      "conflict": 87,
+      "economic": 69,
+      "regulatory": 67,
+      "trend": "up",
       "note": "Live-updated from recent news coverage.",
       "headlines": [],
       "toneReading": "Coverage over the last 3 days has leaned negative.",
       "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
-      "name": "Syria",
-      "region": "MENA",
-      "political": 65,
-      "conflict": 86,
-      "economic": 69,
-      "regulatory": 67,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
-    },
-    {
       "name": "Taiwan",
       "region": "East Asia",
-      "political": 44,
+      "political": 50,
       "conflict": 48,
       "economic": 26,
       "regulatory": 20,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Somalia : Taiwan Denies Social Media Claim It Sent Tanks to Somaliland",
-          "url": "https://allafrica.com/stories/202612210082.html",
-          "domain": "allafrica.com"
-        },
-        {
-          "title": "Trump  made in China  comments on Taiwanese chips raise questions about US policy",
-          "url": "https://www.kmbc.com/article/trump-taiwan-chip-remark-china-policy/74756777",
-          "domain": "kmbc.com"
-        },
-        {
-          "title": "Asian Tiger fragile growth spike - The HinduBusinessLine",
-          "url": "https://www.thehindubusinessline.com/opinion/asian-tigers-fragile-growth-spike/article71842148.ece",
-          "domain": "thehindubusinessline.com"
-        },
-        {
-          "title": "China information manipulation hits Japan , Philippines , Taiwan , researchers say - International",
-          "url": "https://www.dailymirror.lk/international/Chinas-information-manipulation-hits-Japan-Philippines-Taiwan-researchers-say/107-358076",
-          "domain": "dailymirror.lk"
-        }
-      ],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
+      "headlines": [],
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Thailand",
@@ -902,28 +902,7 @@
       "regulatory": 34,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "From Jamaica to Thailand : How reggae found a home in Buddhist culture",
-          "url": "https://www.africanews.com/2026/12/24/from-jamaica-to-thailand-how-reggae-found-a-home-in-buddhist-culture/",
-          "domain": "africanews.com"
-        },
-        {
-          "title": "Bangkok Post - Historical landmarks to light up Thailand New Year celebrations",
-          "url": "https://www.bangkokpost.com/thailand/general/3379058/historical-landmarks-to-light-up-thailands-new-year-celebrations",
-          "domain": "bangkokpost.com"
-        },
-        {
-          "title": "Thailand targets $108 billion tourism revenue in 2027",
-          "url": "https://www.straitstimes.com/asia/se-asia/thailand-aims-to-cut-airport-waits-and-lift-tourism-revenue-to-108-billion-in-2027",
-          "domain": "straitstimes.com"
-        },
-        {
-          "title": "Trade curbs on India questioned",
-          "url": "https://tribune.com.pk/story/2647540/trade-curbs-on-india-questioned",
-          "domain": "tribune.com.pk"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -936,7 +915,28 @@
       "regulatory": 48,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Looking Back & Ahead : Croquettes for the festive table",
+          "url": "https://www.tribuneindia.com/news/food/looking-back-ahead-croquettes-for-the-festive-table/",
+          "domain": "tribuneindia.com"
+        },
+        {
+          "title": "7 Simple Recipes Chefs Make With Christmas Leftovers",
+          "url": "https://www.huffingtonpost.co.uk/entry/recipe-ideas-christmas-leftovers_uk_6b1814a5e4b0c02cc4ec6f09",
+          "domain": "huffingtonpost.co.uk"
+        },
+        {
+          "title": "How long does cooked turkey last in the fridge ? Dates you need to know",
+          "url": "https://www.walesonline.co.uk/lifestyle/how-long-cooked-turkey-lasts-35109753",
+          "domain": "walesonline.co.uk"
+        },
+        {
+          "title": "Love Island united states  Couple Adopts Arcadia Stray Turkey",
+          "url": "https://kfiam640.iheart.com/content/2026-12-21-love-island-usa-couple-adopts-arcadias-stray-turkey/",
+          "domain": "kfiam640.iheart.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -1001,35 +1001,56 @@
       "regulatory": 80,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Trump Ambassador To UN Fuels Fears Of Military Action In Cuba",
+          "url": "https://www.huffingtonpost.co.uk/entry/trump-ambassador-cuba-shaky-action_uk_6b30c51ae4b08783e2777f77",
+          "domain": "huffingtonpost.co.uk"
+        },
+        {
+          "title": "Gold Reserve Files Reply in Support of Rule 60 Motion in CITGO Sale Proceedings",
+          "url": "https://edmontonsun.com/press-releases/business-wire/gold-reserve-files-reply-in-support-of-rule-60-motion-in-citgo-sale-proceedings/",
+          "domain": "edmontonsun.com"
+        },
+        {
+          "title": "Miami Is High On the Hopium",
+          "url": "https://politicalwire.com/2026/12/27/miami-is-high-on-the-hopium/",
+          "domain": "politicalwire.com"
+        },
+        {
+          "title": "Venezuela to provide 3 , 355 homes to earthquake - displaced residents",
+          "url": "https://www.jamaicaobserver.com/2026/12/26/venezuela-provide-3355-homes-earthquake-displaced-residents/",
+          "domain": "jamaicaobserver.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Vietnam",
       "region": "Southeast Asia",
-      "political": 35,
+      "political": 22,
       "conflict": 12,
       "economic": 24,
       "regulatory": 30,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Yemen",
       "region": "MENA",
-      "political": 83,
-      "conflict": 89,
+      "political": 84,
+      "conflict": 88,
       "economic": 82,
       "regulatory": 74,
       "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been notably negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Zimbabwe",
@@ -1040,12 +1061,63 @@
       "regulatory": 64,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Zimbabweans face renewed xenophobic attacks in South Africa",
+          "url": "https://www.aol.co.uk/articles/zimbabweans-face-renewed-xenophobic-attacks-151432000.html",
+          "domain": "aol.co.uk"
+        },
+        {
+          "title": "Zimbabwe Becomes First African Nation to Attain Top WHO Maturity Level 4 Status for Medicines and Vaccine Regulation - The Zimbabwe Mail Zimbabwe Becomes First African Nation to Attain Top WHO Maturity Level 4 Status for Medicines and Vaccine Regulat...",
+          "url": "https://thezimbabwemail.com/health/zimbabwe-becomes-first-african-nation-to-attain-top-who-maturity-level-4-status-for-medicines-and-vaccine-regulation/",
+          "domain": "thezimbabwemail.com"
+        },
+        {
+          "title": "Murdered Zim activist was involved in dispute over Zanu - PF",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-27-murdered-zim-activist-was-involved-in-court-battle-over-defending-zanu-pf/",
+          "domain": "dailymaverick.co.za"
+        },
+        {
+          "title": "Grandmother Returns From Australia to Find US$50 , 000 Retirement Home Doesnt Exist",
+          "url": "https://thezimbabwemail.com/diaspora/retired-nurse-returns-from-australia-retirement-home-scam-grandson-50000/",
+          "domain": "thezimbabwemail.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     }
   ],
   "alerts": [
+    {
+      "name": "Indonesia",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-27T21:53:10.267094+00:00"
+    },
+    {
+      "name": "Myanmar",
+      "from": "HIGH",
+      "to": "SEVERE",
+      "at": "2026-12-27T21:53:10.267094+00:00"
+    },
+    {
+      "name": "Morocco",
+      "from": "LOW",
+      "to": "GUARDED",
+      "at": "2026-12-27T21:53:10.267094+00:00"
+    },
+    {
+      "name": "Serbia",
+      "from": "ELEVATED",
+      "to": "GUARDED",
+      "at": "2026-12-27T21:53:10.267094+00:00"
+    },
+    {
+      "name": "Sri Lanka",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-27T21:53:10.267094+00:00"
+    },
     {
       "name": "Indonesia",
       "from": "LOW",
@@ -1195,36 +1267,6 @@
       "from": "SEVERE",
       "to": "HIGH",
       "at": "2026-12-25T22:29:27.894280+00:00"
-    },
-    {
-      "name": "Libya",
-      "from": "ELEVATED",
-      "to": "HIGH",
-      "at": "2026-12-25T22:29:27.894280+00:00"
-    },
-    {
-      "name": "Bangladesh",
-      "from": "GUARDED",
-      "to": "ELEVATED",
-      "at": "2026-12-25T22:29:27.894280+00:00"
-    },
-    {
-      "name": "Poland",
-      "from": "LOW",
-      "to": "GUARDED",
-      "at": "2026-12-25T22:29:27.894280+00:00"
-    },
-    {
-      "name": "Qatar",
-      "from": "GUARDED",
-      "to": "LOW",
-      "at": "2026-12-25T22:29:27.894280+00:00"
-    },
-    {
-      "name": "France",
-      "from": "LOW",
-      "to": "GUARDED",
-      "at": "2026-12-25T13:04:09.820412+00:00"
     }
   ]
 }
