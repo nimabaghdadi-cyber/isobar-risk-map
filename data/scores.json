@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:34:07.362396+00:00",
+  "generatedAt": "2026-12-29T23:05:50.060408+00:00",
   "source": "GDELT (news tone/volume, 3-day window) blended 50/50 with baseline",
   "countries": [
     {
@@ -18,36 +18,15 @@
     {
       "name": "Argentina",
       "region": "Latin America",
-      "political": 52,
+      "political": 46,
       "conflict": 20,
       "economic": 68,
       "regulatory": 44,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "Court Set to Deliver Ruling on Negligence Linked to Maradona Death - Jowhar News Leader",
-          "url": "https://jowhar.com/court-set-to-deliver-ruling-on-negligence-linked-to-maradonas-death/",
-          "domain": "jowhar.com"
-        },
-        {
-          "title": "Milei predicts  inevitable end  to inflation in Argentina",
-          "url": "https://www.hurriyetdailynews.com/milei-predicts-inevitable-end-to-inflation-in-argentina-231058",
-          "domain": "hurriyetdailynews.com"
-        },
-        {
-          "title": "The farthest country that loves us : A visit to Argentina",
-          "url": "https://www.jpost.com:443/travel/article-919565",
-          "domain": "jpost.com"
-        },
-        {
-          "title": "Diego Maradona doctors and caregivers handed prison terms",
-          "url": "https://www.bucksfreepress.co.uk/news/national/26840852.diego-maradonas-doctors-caregivers-handed-prison-terms/",
-          "domain": "bucksfreepress.co.uk"
-        }
-      ],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Australia",
@@ -56,9 +35,30 @@
       "conflict": 8,
       "economic": 13,
       "regulatory": 10,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "From heavy fines to visa cancellation : Know the biosecurity rules before travelling to Australia",
+          "url": "https://www.sbs.com.au/language/gujarati/en/podcast-episode/from-heavy-fines-to-visa-cancellation-the-biosecurity-rules-you-need-to-know-before-travelling-to-australia/zzdd8jthl",
+          "domain": "sbs.com.au"
+        },
+        {
+          "title": "VietJet puts Qantas and Virgin on notice as it seeks to  shake up  domestic flights in Australia | Airline industry",
+          "url": "https://www.theguardian.com/business/2026/dec/28/vietjet-australia-qantas-virgin-on-notice-domestic-flights",
+          "domain": "theguardian.com"
+        },
+        {
+          "title": "Meghan Markle , Prince Harry warned as they plan  house hunting  trip to Australia",
+          "url": "https://www.thenews.com.pk/latest/1429304-meghan-markle-prince-harry-warned-as-they-plan-house-hunting-trip-to-australia",
+          "domain": "thenews.com.pk"
+        },
+        {
+          "title": "Iran lists Australian navy as  terrorist organisation",
+          "url": "https://www.perthnow.com.au/news/conflict/iran-lists-australian-navy-as-terrorist-organisation-c-23341767",
+          "domain": "perthnow.com.au"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -78,10 +78,23 @@
     {
       "name": "Bangladesh",
       "region": "South Asia",
-      "political": 48,
-      "conflict": 34,
+      "political": 59,
+      "conflict": 42,
       "economic": 44,
       "regulatory": 42,
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
+      "headlines": [],
+      "toneReading": "Coverage over the last 3 days has leaned negative.",
+      "volumeReading": "Coverage volume has been unusually high this week."
+    },
+    {
+      "name": "Belarus",
+      "region": "Europe",
+      "political": 62,
+      "conflict": 36,
+      "economic": 67,
+      "regulatory": 72,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
@@ -89,64 +102,30 @@
       "volumeReading": null
     },
     {
-      "name": "Belarus",
-      "region": "Europe",
-      "political": 61,
-      "conflict": 36,
-      "economic": 67,
-      "regulatory": 72,
-      "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
-    },
-    {
       "name": "Brazil",
       "region": "Latin America",
-      "political": 53,
-      "conflict": 38,
+      "political": 40,
+      "conflict": 30,
       "economic": 42,
       "regulatory": 38,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Canada",
       "region": "North America",
-      "political": 34,
+      "political": 14,
       "conflict": 5,
       "economic": 18,
       "regulatory": 20,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "Canada should limit the number of migrants under the new deal with India",
-          "url": "https://www.theglobeandmail.com/business/commentary/article-canada-should-limit-the-number-of-migrants-under-the-new-deal-with/",
-          "domain": "theglobeandmail.com"
-        },
-        {
-          "title": "New Canada Laws and Travel Rules Taking Effect in 2027 : What to Know",
-          "url": "https://www.newsweek.com/new-canada-laws-and-travel-rules-taking-effect-in-2027-what-to-know-12885381",
-          "domain": "newsweek.com"
-        },
-        {
-          "title": "Why doesnt Japan figure more heavily in Carney global reset ?",
-          "url": "https://www.theglobeandmail.com/opinion/article-japan-canada-carney-global-reset/",
-          "domain": "theglobeandmail.com"
-        },
-        {
-          "title": "Corporate profits remain in the shadows , costing Canada billions as Ottawa fails to act",
-          "url": "https://www.theglobeandmail.com/business/commentary/article-corporate-profits-remain-in-the-shadows-costing-canada-billions-as/",
-          "domain": "theglobeandmail.com"
-        }
-      ],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Chile",
@@ -170,64 +149,22 @@
       "regulatory": 54,
       "trend": "flat",
       "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "Export control loophole lets Chinese firms rent AI GPUs inside the US ex - White House official warns Northern Virginia could become a Chinese AI hub",
-          "url": "https://www.tomshardware.com/tech-industry/policy/export-control-loophole-lets-chinese-firms-rent-ai-gpus-inside-the-us-ex-white-house-official-warns-northern-virginia-could-become-a-chinese-ai-hub",
-          "domain": "tomshardware.com"
-        },
-        {
-          "title": "U . S .- China Year in Review : Trump - Xi Summits , AI Competition",
-          "url": "https://foreignpolicy.com/2026/12/23/china-us-trump-xi-competition-summits-ai-trade-huang/?tpcc=recirc_trending062921",
-          "domain": "foreignpolicy.com"
-        },
-        {
-          "title": "Trump administration says the US , China have agreed to extend their trade truce",
-          "url": "https://www.wcvb.com/article/us-china-tariff-truce-extended-until-2027/74785538",
-          "domain": "wcvb.com"
-        },
-        {
-          "title": "China warns of countermeasures if US proceeds with AI export controls",
-          "url": "https://www.bostonherald.com/2026/12/22/china-countermeasures-ai-export-controls/",
-          "domain": "bostonherald.com"
-        }
-      ],
+      "headlines": [],
       "toneReading": "Coverage over the last 3 days has leaned negative.",
       "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Colombia",
       "region": "Latin America",
-      "political": 57,
-      "conflict": 62,
+      "political": 48,
+      "conflict": 56,
       "economic": 38,
       "regulatory": 40,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "Colombian president orders 40 % reduction of state bureaucracy",
-          "url": "https://www.manilatimes.net/2026/12/27/world/americas-emea/colombian-president-orders-40-reduction-of-state-bureaucracy/2497798",
-          "domain": "manilatimes.net"
-        },
-        {
-          "title": "Colombian president orders 40 pct reduction in state bureaucracy",
-          "url": "https://www.hurriyetdailynews.com/colombian-president-orders-40-pct-reduction-in-state-bureaucracy-231059",
-          "domain": "hurriyetdailynews.com"
-        },
-        {
-          "title": "Concern over return of Colombia Three on peace process",
-          "url": "https://www.aol.co.uk/articles/concern-over-return-colombia-three-000100000.html",
-          "domain": "aol.co.uk"
-        },
-        {
-          "title": "RECLab Prizes Highlight  Mother of Sugar ,  Off - Season ,  La Uni\u00f3n",
-          "url": "https://variety.com/2026/film/global/reclab-prizes-mother-of-sugar-off-season-la-union-1236985464/",
-          "domain": "variety.com"
-        }
-      ],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Cuba",
@@ -251,19 +188,40 @@
       "regulatory": 64,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Africa | The Peninsula Qatar",
+          "url": "https://thepeninsulaqatar.com/category/Africa",
+          "domain": "thepeninsulaqatar.com"
+        },
+        {
+          "title": "Ebola cases soar to 14 , 000 in DR Congo",
+          "url": "https://cedarnews.net/newstasks/1353556/ebola-cases-soar-14-000-dr-congo/",
+          "domain": "cedarnews.net"
+        },
+        {
+          "title": "Breakdancing tries to find its place in Kinshasa",
+          "url": "https://www.hindustantimes.com/lifestyle/art-culture/breakdancing-tries-to-find-its-place-in-kinshasa-101798457947651.html",
+          "domain": "hindustantimes.com"
+        },
+        {
+          "title": "Arab News | Breakdancing tries to find its place in Kinshasa",
+          "url": "https://www.arabnews.com/offbeat/breakdancing-tries-to-find-its-place-in-kinshasa-3018203",
+          "domain": "arabnews.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Ecuador",
       "region": "Latin America",
-      "political": 38,
+      "political": 50,
       "conflict": 57,
       "economic": 36,
       "regulatory": 13,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [
         {
           "title": "[ INTERVIEW ] Ecuador seeks stronger foothold in Asia through new trade pact",
@@ -286,8 +244,8 @@
           "domain": "fool.com"
         }
       ],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has leaned negative.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Egypt",
@@ -296,40 +254,6 @@
       "conflict": 34,
       "economic": 56,
       "regulatory": 44,
-      "trend": "down",
-      "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Field Museum renovations will bring Egypt back into Africa",
-          "url": "https://www.chicagotribune.com/2026/12/28/field-museum-egypt-africa/",
-          "domain": "chicagotribune.com"
-        },
-        {
-          "title": "Egypt vows to take measures to deter any external aggression against Sudan",
-          "url": "https://aa.com.tr/en/middle-east/egypt-vows-to-take-measures-to-deter-any-external-aggression-against-sudan/4172913",
-          "domain": "aa.com.tr"
-        },
-        {
-          "title": "Egypt Cautions Foreign Envoys That Threats to Sudan Affect Its Own National Security",
-          "url": "https://allafrica.com/stories/202612290024.html",
-          "domain": "allafrica.com"
-        },
-        {
-          "title": "Syria , Egypt push for joint investments , industrial ties at Damascus business forum",
-          "url": "https://sana.sy/en/economic/2372205/",
-          "domain": "sana.sy"
-        }
-      ],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
-    },
-    {
-      "name": "Ethiopia",
-      "region": "Sub-Saharan Africa",
-      "political": 60,
-      "conflict": 62,
-      "economic": 58,
-      "regulatory": 52,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
@@ -337,17 +261,51 @@
       "volumeReading": null
     },
     {
-      "name": "France",
-      "region": "Europe",
-      "political": 50,
-      "conflict": 24,
-      "economic": 28,
-      "regulatory": 24,
+      "name": "Ethiopia",
+      "region": "Sub-Saharan Africa",
+      "political": 65,
+      "conflict": 67,
+      "economic": 58,
+      "regulatory": 52,
       "trend": "up",
       "note": "Live-updated from recent news coverage.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Ethiopia wants Egypt to pay billions for blocked River Nile projects",
+          "url": "https://www.africanews.com/2026/12/24/ethiopia-wants-egypt-to-pay-billions-for-blocked-river-nile-projects/",
+          "domain": "africanews.com"
+        },
+        {
+          "title": "Sudan army should choose dialogue over confrontation with Ethiopia | Opinions",
+          "url": "https://www.aljazeera.com/opinions/2026/12/29/sudans-army-should-choose-dialogue-over-confrontation-with-ethiopia",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Explosions reported near Ethiopian military base amid tensions with Sudan",
+          "url": "https://aa.com.tr/en/africa/explosions-reported-near-ethiopian-military-base-amid-tensions-with-sudan/4174854",
+          "domain": "aa.com.tr"
+        },
+        {
+          "title": "Arab League holds emergency talks as Sudan - Ethiopia tensions rise",
+          "url": "https://sana.sy/en/international/2372383/",
+          "domain": "sana.sy"
+        }
+      ],
       "toneReading": "Coverage over the last 3 days has leaned negative.",
       "volumeReading": "Coverage volume has been unusually high this week."
+    },
+    {
+      "name": "France",
+      "region": "Europe",
+      "political": 34,
+      "conflict": 16,
+      "economic": 28,
+      "regulatory": 24,
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Georgia",
@@ -358,46 +316,77 @@
       "regulatory": 38,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Keisha Lance Bottoms inauguration : Free tickets available for Atlanta viewing event - WSB - TV Channel 2",
+          "url": "https://www.wsbtv.com/news/local/atlanta/missed-out-keisha-lance-bottoms-inauguration-tickets-heres-another-way-watch/6DRGGMJF5NHMJCOKY4DPOKQYQU/",
+          "domain": "wsbtv.com"
+        },
+        {
+          "title": "Governor - elect Keisha Lance Bottoms names 8 legislative floor leaders ahead of Georgia session - WSB - TV Channel 2",
+          "url": "https://www.wsbtv.com/news/local/atlanta/meet-8-georgia-lawmakers-chosen-advance-bottoms-legislative-priorities/GJOXLN5JRJFZZNNR2G57EBLOQM/",
+          "domain": "wsbtv.com"
+        },
+        {
+          "title": "B2Press BV : Manay CPA Wins Best of Georgia Award for Second Consecutive Year",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70484817-b2press-bv-manay-cpa-wins-best-of-georgia-award-for-second-consecutive-year-296.htm",
+          "domain": "finanznachrichten.de"
+        },
+        {
+          "title": "Supreme Court puts ruling that overturns election in south Georgia on hold",
+          "url": "https://www.wsbradio.com/news/local/supreme-court-puts-ruling-that-overturns-election-south-georgia-hold/3XO7E3YLFVFKZJFQBBMC7CXRBU/",
+          "domain": "wsbradio.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Germany",
       "region": "Europe",
-      "political": 39,
+      "political": 18,
       "conflict": 8,
       "economic": 26,
       "regulatory": 16,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Haiti",
       "region": "Latin America",
-      "political": 75,
+      "political": 88,
       "conflict": 84,
       "economic": 78,
       "regulatory": 82,
-      "trend": "down",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "up",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "India",
       "region": "South Asia",
-      "political": 43,
+      "political": 30,
       "conflict": 26,
       "economic": 24,
       "regulatory": 32,
-      "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [
+        {
+          "title": "US , China factor in India trade - The HinduBusinessLine",
+          "url": "https://www.thehindubusinessline.com/opinion/us-china-factor-in-indias-trade/article71865543.ece",
+          "domain": "thehindubusinessline.com"
+        },
+        {
+          "title": "Radisson bets on India big fat weddings , eyes 500 hotels as it sharpens expansion strategy",
+          "url": "https://www.moneycontrol.com/news/business/radisson-bets-on-india-s-big-fat-weddings-eyes-500-hotels-as-it-sharpens-expansion-strategy-14111839.html",
+          "domain": "moneycontrol.com"
+        },
         {
           "title": "Thank You For Buying Boeing : Trump Praises Air India As New Dreamliners Arrive On US Routes",
           "url": "https://www.oneindia.com/international/thank-you-for-buying-boeing-trump-praises-air-india-as-new-dreamliners-arrive-on-us-routes-8299117.html",
@@ -407,33 +396,23 @@
           "title": "Tarique Rahman Possible India Visit | What India must get right before a possible visit by Tarique Rahman",
           "url": "https://www.thedailystar.net/news/world/south-asia/news/what-india-must-get-right-possible-visit-tarique-rahman-4368786",
           "domain": "thedailystar.net"
-        },
-        {
-          "title": "Loose ends in India - US trade deal - The HinduBusinessLine",
-          "url": "https://www.thehindubusinessline.com/opinion/loose-ends-in-india-us-trade-deal/article71849825.ece",
-          "domain": "thehindubusinessline.com"
-        },
-        {
-          "title": "Prisoner Transfer Pact : Indians Imprisoned in Qatar Can Now Serve Remaining Sentence in India",
-          "url": "https://www.deccanchronicle.com/nation/prisoner-transfer-pact-indians-imprisoned-in-qatar-can-now-serve-remaining-sentence-in-india-2017142",
-          "domain": "deccanchronicle.com"
         }
       ],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Indonesia",
       "region": "Southeast Asia",
-      "political": 41,
+      "political": 28,
       "conflict": 20,
       "economic": 30,
       "regulatory": 32,
-      "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Iran",
@@ -451,36 +430,36 @@
     {
       "name": "Israel",
       "region": "MENA",
-      "political": 68,
-      "conflict": 74,
+      "political": 58,
+      "conflict": 66,
       "economic": 34,
       "regulatory": 30,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [
-        {
-          "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-          "url": "https://www.wbaltv.com/article/israel-strikes-target-hezbollah-official-near-beirut/74796550",
-          "domain": "wbaltv.com"
-        },
-        {
-          "title": "Israel targets Hezbollah chief of staff Bilal Abu Issa in airstrike near Beirut",
-          "url": "https://nypost.com/2026/12/26/world-news/israel-targets-hezbollah-chief-of-staff-bilal-abu-issa-in-airstrike-near-beirut/",
-          "domain": "nypost.com"
-        },
         {
           "title": "Israel to delay Spanish ambassador return until S\u00e1nchez leaves office",
           "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-919547",
           "domain": "jpost.com"
         },
         {
-          "title": "Israel Sets April 15 Deadline for Hamas to Disarm",
-          "url": "https://www.khaama.com/israel-april-15-deadline-hamas-disarmament/",
-          "domain": "khaama.com"
+          "title": "Israel joining UNICEF board despite killing over 20 , 000 children",
+          "url": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Israel central bank governor Yaron announces resignation",
+          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/27/israel-s-central-bank-governor-yaron-announces-resignation",
+          "domain": "freemalaysiatoday.com"
+        },
+        {
+          "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
+          "url": "https://www.wbaltv.com/article/israel-strikes-target-hezbollah-official-near-beirut/74796550",
+          "domain": "wbaltv.com"
         }
       ],
-      "toneReading": "Coverage over the last 3 days has been notably negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Italy",
@@ -489,9 +468,30 @@
       "conflict": 11,
       "economic": 44,
       "regulatory": 17,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Italy and UN partner on experimental vocational training programme for refugees",
+          "url": "https://www.euronews.com/2026/12/25/italy-partners-with-un-to-bring-refugees-to-europe-through-vocational-training",
+          "domain": "euronews.com"
+        },
+        {
+          "title": "Italy asks Stellantis to update plans ahead of talks",
+          "url": "https://www.rte.ie/news/business/2026/1229/1604238-italy-asks-stellantis-to-update-plans-ahead-of-talks/",
+          "domain": "rte.ie"
+        },
+        {
+          "title": "Six radar satellites join Italy IRIDE",
+          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/iride/six-radar-satellites-join-italy-s-iride",
+          "domain": "esa.int"
+        },
+        {
+          "title": "Tom Kington , Author at Marine Corps Times",
+          "url": "https://www.marinecorpstimes.com/author/tom-kington/",
+          "domain": "marinecorpstimes.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -502,7 +502,7 @@
       "conflict": 10,
       "economic": 22,
       "regulatory": 14,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
@@ -528,30 +528,9 @@
       "conflict": 20,
       "economic": 34,
       "regulatory": 36,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Kazakh president appoints Arman Shakkaliyev as deputy PM , trade minister",
-          "url": "https://www.trend.az/casia/kazakhstan/4262106.html",
-          "domain": "trend.az"
-        },
-        {
-          "title": "Kazakhstan transport sector in 2026 : Infrastructure development and transit growth",
-          "url": "https://www.trend.az/casia/kazakhstan/4261863.html",
-          "domain": "trend.az"
-        },
-        {
-          "title": "Kazakh KTZ launches first agricultural shipment via its own logistics network",
-          "url": "https://www.trend.az/casia/kazakhstan/4262103.html",
-          "domain": "trend.az"
-        },
-        {
-          "title": "KazMunayGas and CNPC advance Shymkent refinery expansion project to FEED stage",
-          "url": "https://www.trend.az/casia/kazakhstan/4262453.html",
-          "domain": "trend.az"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -575,7 +554,7 @@
       "conflict": 34,
       "economic": 64,
       "regulatory": 20,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
@@ -584,28 +563,28 @@
     {
       "name": "Libya",
       "region": "MENA",
-      "political": 66,
-      "conflict": 58,
+      "political": 62,
+      "conflict": 55,
       "economic": 71,
       "regulatory": 42,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Malaysia",
       "region": "Southeast Asia",
-      "political": 44,
+      "political": 31,
       "conflict": 13,
       "economic": 14,
       "regulatory": 18,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Mali",
@@ -623,12 +602,12 @@
     {
       "name": "Mexico",
       "region": "North America",
-      "political": 56,
-      "conflict": 66,
+      "political": 44,
+      "conflict": 58,
       "economic": 40,
       "regulatory": 46,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [
         {
           "title": "Mexico AI server exports surpass vehicles for the first time as US shipments surge over 30 % exports to US hit record highs as Mexico doubles down on server assembly",
@@ -641,9 +620,9 @@
           "domain": "aol.com"
         },
         {
-          "title": "Quiet weather and gradual warm up expected midweek in New Mexico",
-          "url": "https://www.kob.com/weather-stories/quiet-weather-and-gradual-warm-up-expected-midweek-in-new-mexico/",
-          "domain": "kob.com"
+          "title": "Mexico would consider refuge for Cuban officials , sources say",
+          "url": "https://www.aol.com/articles/mexico-consider-refuge-cuban-officials-194950000.html",
+          "domain": "aol.com"
         },
         {
           "title": "Anna From Mexico  movie review : Dhananjaya stars in an utterly outdated drama",
@@ -651,60 +630,81 @@
           "domain": "thehindu.com"
         }
       ],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Morocco",
       "region": "MENA",
-      "political": 32,
+      "political": 42,
       "conflict": 20,
       "economic": 38,
       "regulatory": 18,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Myanmar",
       "region": "Southeast Asia",
-      "political": 82,
+      "political": 69,
       "conflict": 78,
       "economic": 72,
       "regulatory": 70,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "down",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Nigeria",
       "region": "Sub-Saharan Africa",
-      "political": 57,
+      "political": 52,
       "conflict": 60,
       "economic": 54,
       "regulatory": 50,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
-    },
-    {
-      "name": "North Korea",
-      "region": "East Asia",
-      "political": 86,
-      "conflict": 60,
-      "economic": 84,
-      "regulatory": 92,
-      "trend": "flat",
+      "trend": "down",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
+    },
+    {
+      "name": "North Korea",
+      "region": "East Asia",
+      "political": 77,
+      "conflict": 63,
+      "economic": 84,
+      "regulatory": 92,
+      "trend": "down",
+      "note": "Live-updated from recent news coverage.",
+      "headlines": [
+        {
+          "title": "Trump claim on North Korean nukes may underestimate program",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2017/01/03/trump-claim-on-north-korean-nukes-may-underestimate-program/",
+          "domain": "militarytimes.com"
+        },
+        {
+          "title": "North Korea stole virtual assets worth $6 . 9 billion in 2026 : report",
+          "url": "https://www.thenews.com.pk/latest/1429566-north-korea-stole-virtual-assets-worth-69-billion-in-2026-says-south-korea",
+          "domain": "thenews.com.pk"
+        },
+        {
+          "title": "North Korea stole a record $6 . 95 billion in crypto in 2026 ; this one hack accounted for over 90 %",
+          "url": "https://www.moneycontrol.com/news/business/north-korea-stole-a-record-6-95-billion-in-crypto-in-2026-this-one-hack-accounted-for-over-90-14112979.html",
+          "domain": "moneycontrol.com"
+        },
+        {
+          "title": "South Korea exposes North Korea theft of 9 . 3 trillion won assets",
+          "url": "https://www.thenews.com.pk/latest/1429492-south-korea-exposes-north-koreas-theft-of-93-trillion-won-assets",
+          "domain": "thenews.com.pk"
+        }
+      ],
+      "toneReading": "Coverage over the last 3 days has leaned negative.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Pakistan",
@@ -735,15 +735,15 @@
     {
       "name": "Philippines",
       "region": "Southeast Asia",
-      "political": 34,
+      "political": 44,
       "conflict": 30,
       "economic": 32,
       "regulatory": 30,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Poland",
@@ -765,10 +765,31 @@
       "conflict": 14,
       "economic": 22,
       "regulatory": 16,
-      "trend": "up",
+      "trend": "flat",
       "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
+      "headlines": [
+        {
+          "title": "Bennett tests coalition with bill to designate Qatar an enemy state",
+          "url": "https://www.israelnationalnews.com/news/439842",
+          "domain": "israelnationalnews.com"
+        },
+        {
+          "title": "Tourism marks year of resilience and global recognition in 2026",
+          "url": "http://thepeninsulaqatar.com/article/27/12/2026/tourism-marks-year-of-resilience-and-global-recognition-in-2026",
+          "domain": "thepeninsulaqatar.com"
+        },
+        {
+          "title": "Agreement enables Indian prisoners in Qatar to serve residual sentences in India",
+          "url": "https://www.prokerala.com/news/articles/a1853247.html",
+          "domain": "prokerala.com"
+        },
+        {
+          "title": "Israel former premier submits bill to designate Qatar as  enemy state",
+          "url": "https://aa.com.tr/en/middle-east/israel-s-former-premier-submits-bill-to-designate-qatar-as-enemy-state-/4174936",
+          "domain": "aa.com.tr"
+        }
+      ],
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
       "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
@@ -778,9 +799,30 @@
       "conflict": 74,
       "economic": 64,
       "regulatory": 76,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Arab News | Ukraine receives 251 bodies in swap with Russia",
+          "url": "https://www.arabnews.com/world/ukraine-receives-251-bodies-in-swap-with-russia-3017672",
+          "domain": "arabnews.com"
+        },
+        {
+          "title": "What is price of Russia turn to China ?",
+          "url": "https://www.dailysabah.com/opinion/op-ed/what-is-price-of-russias-turn-to-china",
+          "domain": "dailysabah.com"
+        },
+        {
+          "title": "As Russia gets desperate , the grey zone gets nastier",
+          "url": "https://www.hindustantimes.com/world-news/as-russia-gets-desperate-the-grey-zone-gets-nastier-101798515864084.html",
+          "domain": "hindustantimes.com"
+        },
+        {
+          "title": "Trump questions suspected Russian sabotage behind Serbia blasts",
+          "url": "https://www.kcci.com/article/trump-questions-suspected-russian-sabotage-serbia-blasts/74795019",
+          "domain": "kcci.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -791,9 +833,30 @@
       "conflict": 26,
       "economic": 30,
       "regulatory": 36,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Pakistan condemns Houthi missile attack on Riyadh , reaffirms solidarity with Saudi Arabia",
+          "url": "https://www.samaa.tv/2087362946-pakistan-condemns-houthi-attack-on-riyadh-reaffirms-solidarity-with-saudi-arabia",
+          "domain": "samaa.tv"
+        },
+        {
+          "title": "Black Duck Software : Black Duck Expands Investment in Saudi Arabia with New Regional Headquarters in Riyadh",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70480135-black-duck-software-black-duck-expands-investment-in-saudi-arabia-with-new-regional-headquarters-in-riyadh-008.htm",
+          "domain": "finanznachrichten.de"
+        },
+        {
+          "title": "No Abraham Accords , No Reactor : Trump Is Right About Saudi Arabia",
+          "url": "https://www.gatestoneinstitute.org/23070/saudi-arabia-nuclear-reactor-abraham-accords",
+          "domain": "gatestoneinstitute.org"
+        },
+        {
+          "title": "Sudan Strongly Condemns Missile Attack On Brotherly Kingdom of Saudi Arabia",
+          "url": "https://allafrica.com/stories/202612280084.html",
+          "domain": "allafrica.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -817,41 +880,20 @@
       "conflict": 4,
       "economic": 10,
       "regulatory": 8,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Why 98 % of Nvidia chips booked in Singapore never land in there , and what data centres there do instead",
-          "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/29/why-98-of-nvidia-chips-booked-in-singapore-never-land-in-there-and-what-data-centres-there-do-instead",
-          "domain": "thestar.com.my"
-        },
-        {
-          "title": "Singapore says Megaspeed to be charged after Nvidia chips diversion allegations",
-          "url": "https://www.yahoo.com/news/world/articles/singapore-says-megaspeed-charged-nvidia-080607946.html",
-          "domain": "yahoo.com"
-        },
-        {
-          "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
-          "url": "https://www.cbsnews.com/news/singapore-megapseed-nvidia-charged-ai-chips/",
-          "domain": "cbsnews.com"
-        },
-        {
-          "title": "Megaspeed charged in Singapore over alleged Nvidia AI chip transfers",
-          "url": "https://www.dailysabah.com/business/economy/turkiye-says-necessary-steps-to-be-taken-over-eu-industrial-policies-258644",
-          "domain": "dailysabah.com"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
     {
       "name": "Somalia",
       "region": "Sub-Saharan Africa",
-      "political": 62,
-      "conflict": 93,
+      "political": 63,
+      "conflict": 94,
       "economic": 67,
       "regulatory": 42,
-      "trend": "up",
+      "trend": "flat",
       "note": "Live-updated from recent news coverage.",
       "headlines": [],
       "toneReading": "Coverage over the last 3 days has leaned negative.",
@@ -860,49 +902,49 @@
     {
       "name": "South Africa",
       "region": "Sub-Saharan Africa",
-      "political": 52,
-      "conflict": 38,
+      "political": 38,
+      "conflict": 30,
       "economic": 46,
       "regulatory": 40,
-      "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [
+        {
+          "title": "SAT new destination marketing initiative : George and Gary Big Trip to South Africa",
+          "url": "https://www.bizcommunity.com/article/sat-new-destination-marketing-initiative-george-and-gary-big-trip-to-south-africa-304068a",
+          "domain": "bizcommunity.com"
+        },
+        {
+          "title": "From Trump to Formula One : South Africa high - stakes year in the global spotlight",
+          "url": "https://www.citizen.co.za/news/south-africa/from-trump-to-formula-one-south-africas-high-stakes-year-global-spotlight/",
+          "domain": "citizen.co.za"
+        },
+        {
+          "title": "Rabada and Nortje pace blows England away in second Test",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-29-rabada-and-nortje-pace-blows-england-away-as-proteas-pull-level-in-test-series/",
+          "domain": "dailymaverick.co.za"
+        },
+        {
+          "title": "England takes early control as South Africa slips to 72 - 4 in Boxing Day Test",
+          "url": "https://www.dailyexcelsior.com/england-takes-early-control-as-south-africa-slips-to-72-4-in-boxing-day-test/",
+          "domain": "dailyexcelsior.com"
+        }
+      ],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "South Korea",
       "region": "East Asia",
-      "political": 43,
+      "political": 30,
       "conflict": 24,
       "economic": 20,
       "regulatory": 18,
-      "trend": "flat",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "Trump Twists Shared Cost of American Military in South Korea",
-          "url": "https://www.factcheck.org/2026/12/trump-twists-shared-cost-of-american-military-in-south-korea/",
-          "domain": "factcheck.org"
-        },
-        {
-          "title": "Chinese tourist arrivals in S . Korea hit Jan - Nov high since 2017 ; shifting travel tastes reportedly fuel surge",
-          "url": "https://www.globaltimes.cn/page/202612/1377046.shtml",
-          "domain": "globaltimes.cn"
-        },
-        {
-          "title": "South Korea races to build nuclear sub as North Korea advances its own programme",
-          "url": "https://timesofindia.indiatimes.com/defence/news/south-korea-races-to-build-nuclear-sub-as-north-korea-advances-its-own-programme/articleshow/137134041.cms",
-          "domain": "timesofindia.indiatimes.com"
-        },
-        {
-          "title": "For first time in decades , South Korea foreign adoptions are at zero :: WRAL . com",
-          "url": "https://www.wral.com/news/ap/6ea4f-for-first-time-in-decades-south-korea-s-foreign-adoptions-are-at-zero/",
-          "domain": "wral.com"
-        }
-      ],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Sri Lanka",
@@ -911,7 +953,7 @@
       "conflict": 18,
       "economic": 52,
       "regulatory": 38,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
@@ -926,7 +968,28 @@
       "regulatory": 80,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Pakistan , five other Muslim countries warn against escalation after reported RSF entry into Sudan",
+          "url": "https://tribune.com.pk/story/2647677/pakistan-five-other-muslim-countries-warn-against-escalation-after-reported-rsf-entry-into-sudan",
+          "domain": "tribune.com.pk"
+        },
+        {
+          "title": "MSF suspends South Sudan clinics after staff attacks",
+          "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks",
+          "domain": "aljazeera.com"
+        },
+        {
+          "title": "Arab and Islamic Nations Raise Alarm Over Sudan Border Tensions",
+          "url": "https://allafrica.com/view/group/main/main/id/00099325.html",
+          "domain": "allafrica.com"
+        },
+        {
+          "title": "African Union calls for immediate end to hostilities along Ethiopia - Sudan border",
+          "url": "https://aa.com.tr/en/africa/african-union-calls-for-immediate-end-to-hostilities-along-ethiopia-sudan-border/4173103",
+          "domain": "aa.com.tr"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -950,7 +1013,7 @@
       "conflict": 48,
       "economic": 26,
       "regulatory": 20,
-      "trend": "down",
+      "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
       "toneReading": "No recent coverage found.",
@@ -959,15 +1022,15 @@
     {
       "name": "Thailand",
       "region": "Southeast Asia",
-      "political": 40,
+      "political": 45,
       "conflict": 26,
       "economic": 32,
       "regulatory": 34,
-      "trend": "flat",
-      "note": "No fresh coverage this cycle; showing baseline.",
+      "trend": "up",
+      "note": "Live-updated from recent news coverage.",
       "headlines": [],
-      "toneReading": "No recent coverage found.",
-      "volumeReading": null
+      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
+      "volumeReading": "Coverage volume has been unusually high this week."
     },
     {
       "name": "Turkey",
@@ -985,19 +1048,19 @@
           "domain": "tribuneindia.com"
         },
         {
-          "title": "7 Simple Recipes Chefs Make With Christmas Leftovers",
-          "url": "https://www.huffingtonpost.co.uk/entry/recipe-ideas-christmas-leftovers_uk_6b1814a5e4b0c02cc4ec6f09",
-          "domain": "huffingtonpost.co.uk"
-        },
-        {
           "title": "Three recipes to put your leftover turkey and ham to good use",
           "url": "https://www.irishtimes.com/food/2022/12/24/three-recipes-to-put-your-leftover-turkey-and-ham-to-good-use/",
           "domain": "irishtimes.com"
         },
         {
-          "title": "How long does cooked turkey last in the fridge ? Dates you need to know",
-          "url": "https://www.walesonline.co.uk/lifestyle/how-long-cooked-turkey-lasts-35109753",
-          "domain": "walesonline.co.uk"
+          "title": "7 Simple Recipes Chefs Make With Christmas Leftovers",
+          "url": "https://www.huffingtonpost.co.uk/entry/recipe-ideas-christmas-leftovers_uk_6b1814a5e4b0c02cc4ec6f09",
+          "domain": "huffingtonpost.co.uk"
+        },
+        {
+          "title": "Indian Analyst Kashmir - Kurdistan Suggestion Riles Turkish Users",
+          "url": "https://idrw.org/sushant-sareen-kurdistan-remarks-turkey-india-debate/",
+          "domain": "idrw.org"
         }
       ],
       "toneReading": "No recent coverage found.",
@@ -1023,6 +1086,40 @@
       "conflict": 92,
       "economic": 70,
       "regulatory": 58,
+      "trend": "flat",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [
+        {
+          "title": "Volodymyr Zelensky : Russia struck with Ukraine - produced ballistic missiles for first time",
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919551",
+          "domain": "jpost.com"
+        },
+        {
+          "title": "Ukraine supplies al - Qaeda - linked rebels in Mali with drones , training",
+          "url": "https://www.jpost.com/international/internationalrussia-ukraine-war/article-919548",
+          "domain": "jpost.com"
+        },
+        {
+          "title": "Why Russia war against Ukraine wont end in 2027 \u2013 POLITICO",
+          "url": "https://www.politico.eu/article/russia-war-against-ukraine-will-continue-in-2027/",
+          "domain": "politico.eu"
+        },
+        {
+          "title": "Belarus to facilitate final Russia - Ukraine POW exchange",
+          "url": "https://www.jpost.com:443/international/internationalrussia-ukraine-war/article-919708",
+          "domain": "jpost.com"
+        }
+      ],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
+    },
+    {
+      "name": "United Kingdom",
+      "region": "Europe",
+      "political": 26,
+      "conflict": 10,
+      "economic": 24,
+      "regulatory": 22,
       "trend": "down",
       "note": "No fresh coverage this cycle; showing baseline.",
       "headlines": [],
@@ -1030,51 +1127,17 @@
       "volumeReading": null
     },
     {
-      "name": "United Kingdom",
-      "region": "Europe",
-      "political": 43,
-      "conflict": 10,
-      "economic": 24,
-      "regulatory": 22,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [],
-      "toneReading": "Coverage over the last 3 days has been mixed or neutral.",
-      "volumeReading": "Coverage volume has been unusually high this week."
-    },
-    {
       "name": "United States",
       "region": "North America",
-      "political": 50,
-      "conflict": 20,
+      "political": 32,
+      "conflict": 12,
       "economic": 24,
       "regulatory": 28,
-      "trend": "up",
-      "note": "Live-updated from recent news coverage.",
-      "headlines": [
-        {
-          "title": "The United States will allow foreign visitors to enter and leave without a visa if they have an ESTA authorization and meet admissibility requirements",
-          "url": "https://www.cronista.com/en/immigration/the-united-states-will-allow-foreign-visitors-to-enter-and-leave-without-a-visa-if-they-have-an-esta-authorization-and-meet-admissibility-requirements/",
-          "domain": "cronista.com"
-        },
-        {
-          "title": "South Korean president says nuclear submarine plan is advancing",
-          "url": "https://www.wbaltv.com/article/south-korean-president-says-nuclear-submarine-plan-is-advancing-but-us-fuel-deal-unresolved/74796284",
-          "domain": "wbaltv.com"
-        },
-        {
-          "title": "Somali refugees offered $3 , 000 and a flight to leave US by Feb . 15 or face deportation",
-          "url": "https://wpde.com/news/nation-world/somali-refugees-offered-3000-and-a-flight-to-leave-us-by-feb-15-or-face-deportation-markwayne-mullin-ice",
-          "domain": "wpde.com"
-        },
-        {
-          "title": "China urges US to uphold stable economic , trade ties",
-          "url": "https://www.pakistantoday.com.pk/2026/12/24/china-urges-us-to-uphold-stable-economic-trade-ties",
-          "domain": "pakistantoday.com.pk"
-        }
-      ],
-      "toneReading": "Coverage over the last 3 days has leaned negative.",
-      "volumeReading": "Coverage volume has been unusually high this week."
+      "trend": "down",
+      "note": "No fresh coverage this cycle; showing baseline.",
+      "headlines": [],
+      "toneReading": "No recent coverage found.",
+      "volumeReading": null
     },
     {
       "name": "Venezuela",
@@ -1085,28 +1148,7 @@
       "regulatory": 80,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Venezuela to provide 3 , 355 homes to earthquake - displaced residents",
-          "url": "https://www.jamaicaobserver.com/2026/12/26/venezuela-provide-3355-homes-earthquake-displaced-residents/",
-          "domain": "jamaicaobserver.com"
-        },
-        {
-          "title": "Billionaire Who Flew to Venezuela With Melania Trump Adviser Later Won Deals to Operate Six Oil Fields",
-          "url": "https://www.ibtimes.co.uk/belgian-billionaire-oil-firm-venezuela-fields-trump-adviser-1841623",
-          "domain": "ibtimes.co.uk"
-        },
-        {
-          "title": "Venezuelan exile pardoned by dictatorship among 1 , 007 on regime list",
-          "url": "https://www.foxnews.com/opinion/venezuela-pardoned-me-crimes-i-never-committed-america-saved-my-life",
-          "domain": "foxnews.com"
-        },
-        {
-          "title": "Houthis call for Cuba to target Florida",
-          "url": "https://www.israelnationalnews.com/news/439766",
-          "domain": "israelnationalnews.com"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -1132,28 +1174,7 @@
       "regulatory": 74,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [
-        {
-          "title": "Arab News | US envoy condemns  Houthi brutality  as fighting rages in Taiz",
-          "url": "https://www.arabnews.com/middle-east/us-envoy-condemns-houthi-brutality-as-fighting-rages-in-taiz-3018129",
-          "domain": "arabnews.com"
-        },
-        {
-          "title": "Arab News | Humanity beyond conflict : Yemenis building lives and finding belonging in Saudi Arabia",
-          "url": "https://www.arabnews.com/saudi-arabia/humanity-beyond-conflict-yemenis-building-lives-and-finding-belonging-in-saudi-arabia-3017526",
-          "domain": "arabnews.com"
-        },
-        {
-          "title": "Taiz Stands Against the Hijacking of Yemen",
-          "url": "https://english.aawsat.com/opinion/5357955-taiz-stands-against-hijacking-yemen",
-          "domain": "english.aawsat.com"
-        },
-        {
-          "title": "Eleven killed in Saudi strike in Yemen , Houthi - run TV reports",
-          "url": "https://www.jpost.com:443/middle-east/article-919508",
-          "domain": "jpost.com"
-        }
-      ],
+      "headlines": [],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     },
@@ -1166,12 +1187,111 @@
       "regulatory": 64,
       "trend": "flat",
       "note": "No fresh coverage this cycle; showing baseline.",
-      "headlines": [],
+      "headlines": [
+        {
+          "title": "Zimbabwe trade deficit surges to US$554 million",
+          "url": "https://bulawayo24.com/index-id-news-sc-national-byo-268518.html",
+          "domain": "bulawayo24.com"
+        },
+        {
+          "title": "Japan targets fresh investment opportunities in Zimbabwe",
+          "url": "https://newsday.co.zw/article/japan-targets-fresh-investment-opportunities-in-zimbabwe",
+          "domain": "newsday.co.zw"
+        },
+        {
+          "title": "Zimbabwe : Guruve - Based Chinese Mining Firm Loses Court Bid to Appoint Arbitrator in U . S . $700 , 000 Chrome Dump Dispute",
+          "url": "https://allafrica.com/stories/202612280071.html",
+          "domain": "allafrica.com"
+        },
+        {
+          "title": "Zimbabwe trade deficit widens further in November as export falls",
+          "url": "https://www.newzimbabwe.com/zimbabwes-trade-deficit-widens-further-in-november-as-exports-fall/",
+          "domain": "newzimbabwe.com"
+        }
+      ],
       "toneReading": "No recent coverage found.",
       "volumeReading": null
     }
   ],
   "alerts": [
+    {
+      "name": "France",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "Brazil",
+      "from": "ELEVATED",
+      "to": "GUARDED",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "United States",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "Mexico",
+      "from": "HIGH",
+      "to": "ELEVATED",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "South Africa",
+      "from": "ELEVATED",
+      "to": "GUARDED",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "India",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "Indonesia",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "South Korea",
+      "from": "GUARDED",
+      "to": "LOW",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "Myanmar",
+      "from": "SEVERE",
+      "to": "HIGH",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "Libya",
+      "from": "HIGH",
+      "to": "ELEVATED",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "Bangladesh",
+      "from": "GUARDED",
+      "to": "ELEVATED",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "Morocco",
+      "from": "LOW",
+      "to": "GUARDED",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
+    {
+      "name": "Colombia",
+      "from": "HIGH",
+      "to": "ELEVATED",
+      "at": "2026-12-29T23:05:50.060408+00:00"
+    },
     {
       "name": "Brazil",
       "from": "GUARDED",
@@ -1273,84 +1393,6 @@
       "from": "GUARDED",
       "to": "ELEVATED",
       "at": "2026-12-28T15:37:05.782725+00:00"
-    },
-    {
-      "name": "Kazakhstan",
-      "from": "LOW",
-      "to": "GUARDED",
-      "at": "2026-12-28T15:37:05.782725+00:00"
-    },
-    {
-      "name": "Morocco",
-      "from": "GUARDED",
-      "to": "LOW",
-      "at": "2026-12-28T04:50:48.311157+00:00"
-    },
-    {
-      "name": "Indonesia",
-      "from": "GUARDED",
-      "to": "LOW",
-      "at": "2026-12-27T21:53:10.267094+00:00"
-    },
-    {
-      "name": "Myanmar",
-      "from": "HIGH",
-      "to": "SEVERE",
-      "at": "2026-12-27T21:53:10.267094+00:00"
-    },
-    {
-      "name": "Morocco",
-      "from": "LOW",
-      "to": "GUARDED",
-      "at": "2026-12-27T21:53:10.267094+00:00"
-    },
-    {
-      "name": "Serbia",
-      "from": "ELEVATED",
-      "to": "GUARDED",
-      "at": "2026-12-27T21:53:10.267094+00:00"
-    },
-    {
-      "name": "Sri Lanka",
-      "from": "GUARDED",
-      "to": "LOW",
-      "at": "2026-12-27T21:53:10.267094+00:00"
-    },
-    {
-      "name": "Indonesia",
-      "from": "LOW",
-      "to": "GUARDED",
-      "at": "2026-12-27T12:41:00.757088+00:00"
-    },
-    {
-      "name": "Myanmar",
-      "from": "SEVERE",
-      "to": "HIGH",
-      "at": "2026-12-27T12:41:00.757088+00:00"
-    },
-    {
-      "name": "Morocco",
-      "from": "GUARDED",
-      "to": "LOW",
-      "at": "2026-12-27T12:41:00.757088+00:00"
-    },
-    {
-      "name": "Qatar",
-      "from": "GUARDED",
-      "to": "LOW",
-      "at": "2026-12-27T12:41:00.757088+00:00"
-    },
-    {
-      "name": "Serbia",
-      "from": "GUARDED",
-      "to": "ELEVATED",
-      "at": "2026-12-27T12:41:00.757088+00:00"
-    },
-    {
-      "name": "Sri Lanka",
-      "from": "LOW",
-      "to": "GUARDED",
-      "at": "2026-12-27T12:41:00.757088+00:00"
     }
   ]
 }
